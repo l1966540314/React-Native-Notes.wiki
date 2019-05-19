@@ -2,6 +2,8 @@
 
 [React Native中文网](https://reactnative.cn/docs/next/getting-started/)
 
+[expo CLI快速入门](https://facebook.github.io/react-native/docs/getting-started.html)
+
 安装expo:
 
 `npm install -g expo-cli`
