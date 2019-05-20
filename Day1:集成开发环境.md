@@ -26,3 +26,5 @@ source ~/.profile
 刷新：`command + r`
 
 打开开发者菜单：`command + d`
+
+开发错误会直接在模拟器上显示，React Native程序运行时出现的Warnings也会被直接显示在屏幕上，以黄色的背景显示。可以通过console.warn()来手动触发Warning。也可以通过`console.disableYellowBox = true`禁止显示，或者通过`console.ignoredYellowBox = ['Warning: ...']`;来忽略warning
