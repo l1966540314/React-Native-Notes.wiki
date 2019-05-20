@@ -23,3 +23,6 @@ export PATH=~/.npm-global/bin:$PATH
 #第四步：update profile。使其生效
 source ~/.profile
 ```
+刷新：`command + r`
+
+打开开发者菜单：`command + d`
