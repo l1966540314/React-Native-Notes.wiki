@@ -46,3 +46,45 @@ console.log(cat instanceof Animal);
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-code1.png?raw=true)
 
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-code2.png?raw=true)
+
+### 模块化
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-%E6%A8%A1%E5%9D%97%E5%8C%96.png?raw=true)
+
+### export
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-export.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-export2.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-export3.png?raw=true)
+
+### import
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-import.png?raw=true)
+
+### Arrow
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-Arrow.png?raw=true)
+
+### 箭头函数结构
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-箭头函数结构.png?raw=true)
+
+### 卸载监听器
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-卸载监听器1.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-卸载监听器2.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-卸载监听器3.png?raw=true)
+
+### 函数参数默认值
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-函数参数默认值1.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-函数参数默认值2.png?raw=true)
+
+### 魔板字符串
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-魔板字符串1.png?raw=true)
