@@ -45,3 +45,15 @@ source ~/.profile
 #### 工具介绍
 
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D.png?raw=true)
+
+#### 执行控工具
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/%E6%89%A7%E8%A1%8C%E6%8E%A7%E5%B7%A5%E5%85%B7.png?raw=true)
+
+#### 管理断点
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/%E7%AE%A1%E7%90%86%E6%96%AD%E7%82%B9.png?raw=true)
+
+#### 编辑断点
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/%E7%BC%96%E8%BE%91%E6%96%AD%E7%82%B9.png?raw=true)
