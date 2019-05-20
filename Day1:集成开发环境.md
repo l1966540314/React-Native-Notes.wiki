@@ -32,3 +32,10 @@ source ~/.profile
 #### 开发工具介绍
 
 ![](https://raw.githubusercontent.com/l1966540314/React-Native-Notes/master/Img/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D.png)
+
+#### iOS真机调试
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/%E7%9C%9F%E6%9C%BA%E8%B0%83%E8%AF%95.png?raw=true)
+
+![改为电脑IP地址](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/%E7%9C%9F%E6%9C%BA%E8%B0%83%E8%AF%952.png?raw=true)
+改为本机IP地址
