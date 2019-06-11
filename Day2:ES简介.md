@@ -146,3 +146,11 @@ console.log(cat instanceof Animal);
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午10.57.43.png?raw=true)
 
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午10.58.31.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午11.05.40.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午11.06.38.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午11.07.11.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午11.07.44.png?raw=true)
