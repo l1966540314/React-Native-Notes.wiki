@@ -90,3 +90,5 @@ console.log(cat instanceof Animal);
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/2-魔板字符串1.png?raw=true)
 
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照%202019-06-11%20下午9.38.48.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午9.44.40.png?raw=true)
