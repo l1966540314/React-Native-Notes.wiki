@@ -92,3 +92,21 @@ console.log(cat instanceof Animal);
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照%202019-06-11%20下午9.38.48.png?raw=true)
 
 ![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午9.44.40.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午9.48.53.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午9.51.57.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午9.52.24.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午9.56.42.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午10.01.32.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午10.02.59.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午10.06.58.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午10.08.33.png?raw=true)
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/屏幕快照2019-06-11下午10.09.00.png?raw=true)
