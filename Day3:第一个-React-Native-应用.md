@@ -87,3 +87,27 @@ const LHStyles = StyleSheet.create(
   }
 );
 ```
+### justifyContent 设置横向排列位置
+```js
+const LHStyles = StyleSheet.create(
+  {
+    container:{
+      flex: 1,
+      backgroundColor:'gray',
+      flexDirection: 'row',
+//子视图水平居中效果
+      justifyContent: 'center'
+    },
+    view1:{
+      height: 150,
+      width: 150,
+      backgroundColor:'red'
+    },
+    view2:{
+      height:150,
+      width:150,
+      backgroundColor:'green'
+    }
+  }
+);
+```
