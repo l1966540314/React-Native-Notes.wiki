@@ -159,3 +159,22 @@ const LHStyles = StyleSheet.create(
   }
 );
 ```
+### flex 设置组件所占空间
+```js
+const LHStyles = StyleSheet.create(
+  {
+    container:{
+      flex: 1,
+      backgroundColor:'gray',
+    },
+    view1:{
+      flex: 1,
+      backgroundColor:'red'
+    },
+    view2:{
+      flex: 1,
+      backgroundColor:'green',
+    }
+  }
+);
+```
