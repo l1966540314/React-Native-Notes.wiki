@@ -111,3 +111,28 @@ const LHStyles = StyleSheet.create(
   }
 );
 ```
+### alignltems 设置纵向排列位置
+```js
+const LHStyles = StyleSheet.create(
+  {
+    container:{
+      flex: 1,
+      backgroundColor:'gray',
+      flexDirection: 'row',
+      alignItems: 'center',
+//实现子组件垂直居中
+      justifyContent: 'center'
+    },
+    view1:{
+      height: 150,
+      width: 150,
+      backgroundColor:'red'
+    },
+    view2:{
+      height:150,
+      width:150,
+      backgroundColor:'green'
+    }
+  }
+);
+```
