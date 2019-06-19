@@ -136,3 +136,26 @@ const LHStyles = StyleSheet.create(
   }
 );
 ```
+### alignSelf 设置特定组件的排列
+```js
+const LHStyles = StyleSheet.create(
+  {
+    container:{
+      flex: 1,
+      backgroundColor:'gray',
+    },
+    view1:{
+      height: 150,
+      width: 150,
+      backgroundColor:'red'
+    },
+    view2:{
+      height:150,
+      width:150,
+      backgroundColor:'green',
+//特定组件的排列情况
+      alignSelf: 'center'
+    }
+  }
+);
+```
