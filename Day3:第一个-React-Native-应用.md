@@ -25,3 +25,40 @@
 接着，通过指定设备名称就可以运行 iOS App
 
 `react-native run-ios --simulator "iPhone 7"`
+
+### flexDirection 设置组件的排列
+
+```js
+export default class App extends Component<Props> {
+  render() {
+    return (
+      <View style={LHStyles.container}>
+        <View style={LHStyles.view1}></View>
+        <View style={LHStyles.view2}></View>
+      </View>
+    );
+  }
+}
+
+const LHStyles = StyleSheet.create(
+  {
+    container:{
+      flex: 1,
+      backgroundColor:'gray',
+//column默认纵向
+//row横向排列
+      flexDirection: 'row',
+    },
+    view1:{
+      height: 150,
+      width: 150,
+      backgroundColor:'red'
+    },
+    view2:{
+      height:150,
+      width:150,
+      backgroundColor:'green'
+    }
+  }
+);
+```
