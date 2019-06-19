@@ -172,6 +172,7 @@ const LHStyles = StyleSheet.create(
       backgroundColor:'red'
     },
     view2:{
+//所占父视图空间比例
       flex: 1,
       backgroundColor:'green',
     }
