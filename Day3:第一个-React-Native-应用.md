@@ -63,3 +63,27 @@ const LHStyles = StyleSheet.create(
 );
 ```
 ### flexWrap 设置是否换行
+
+```js
+const LHStyles = StyleSheet.create(
+  {
+    container:{
+      flex: 1,
+      backgroundColor:'gray',
+      flexDirection: 'row',
+//一行排不下，是否换行显示
+      flexWrap:'wrap'
+    },
+    view1:{
+      height: 200,
+      width: 300,
+      backgroundColor:'red'
+    },
+    view2:{
+      height:200,
+      width:200,
+      backgroundColor:'green'
+    }
+  }
+);
+```
