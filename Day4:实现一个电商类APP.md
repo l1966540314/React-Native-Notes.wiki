@@ -41,3 +41,59 @@ Ecommerce = StyleSheet.create({
   },
 });
 ```
+### 实现搜索栏
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/Simulator%20Screen%20Shot%20-%20iPhone%20X%20-%202019-06-26%20at%2012.33.13.png?raw=true)
+
+```js
+import {Platform, StyleSheet, Text, View, Button,TextInput} from 'react-native';
+export default class App extends Component<Props> {
+  render() {
+    return (
+      <View style={Ecommerce.container}>
+        <View style={Ecommerce.seachBar}>
+          <TextInput style={Ecommerce.input} placeholder='搜索商品'></TextInput>
+          <Button style={Ecommerce.button} title='搜索'></Button>
+        </View>
+        <View style={Ecommerce.advertisement}></View>
+        <View style={Ecommerce.products}></View>
+      </View>
+    );
+  }
+}
+
+Ecommerce = StyleSheet.create({
+  container:{
+    flex:1,
+    backgroundColor:'#e0e0e0',
+  },
+  seachBar:{
+    marginTop:  Platform.OS == 'ios' ? 30 : 0,
+    backgroundColor:'red',
+    alignItems:'center',
+    justifyContent:'center',
+    height:40,
+    flexDirection:'row',
+  },
+  advertisement:{
+    backgroundColor:'green',
+    height:180,
+    justifyContent:'center',
+    alignItems:'center',
+  },
+  products:{
+    flex:1,
+    backgroundColor:'blue',
+    justifyContent:'center',
+    alignItems:'center',
+  },
+  input:{
+    borderColor:'gray',
+    borderWidth:2,
+    flex:1,
+  },
+  button:{
+    flex:1,
+  },
+});
+```
