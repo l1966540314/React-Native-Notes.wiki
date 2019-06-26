@@ -1,4 +1,7 @@
 ### 设计首页布局
+
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/Simulator%20Screen%20Shot%20-%20iPhone%20X%20-%202019-06-26%20at%2011.43.44.png?raw=true)
+
 ```js
 export default class App extends Component<Props> {
   render() {
