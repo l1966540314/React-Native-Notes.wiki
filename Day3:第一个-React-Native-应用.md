@@ -180,6 +180,7 @@ const LHStyles = StyleSheet.create(
 );
 ```
 ### 课后题
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A72019-06-26%E4%B8%8A%E5%8D%8811.00.37.png?raw=true)
 ```js
 export default class App extends Component<Props> {
   render() {
