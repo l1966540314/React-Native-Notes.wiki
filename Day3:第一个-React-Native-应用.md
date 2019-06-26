@@ -179,3 +179,45 @@ const LHStyles = StyleSheet.create(
   }
 );
 ```
+### 课后题
+```js
+export default class App extends Component<Props> {
+  render() {
+    return (
+      <View style={threeViews.container}>
+        <View style={threeViews.topView}></View>
+        <View style={threeViews.middleView}></View>
+        <View style={threeViews.bottomView}></View>
+      </View>
+    );
+  }
+}
+
+threeViews = StyleSheet.create({
+  container:{
+    flex: 1,
+    backgroundColor:'#e0e0e0',
+    flexDirection:'column',
+    justifyContent:'center',
+  },
+  topView:{
+    width:200,
+    height:150,
+    backgroundColor:'red',
+    margin:20,
+    alignSelf:'center'
+  },
+  middleView:{
+    width:200,
+    height:150,
+    backgroundColor:'green',
+    marginBottom:20,
+  },
+  bottomView:{
+    width:200,
+    height:150,
+    backgroundColor:'yellow',
+    alignSelf:'center',
+  },
+});
+```
