@@ -97,3 +97,84 @@ Ecommerce = StyleSheet.create({
   },
 });
 ```
+### 设计轮播模块
+```js
+type Props = {};
+export default class App extends Component<Props> {
+  render() {
+    return (
+      <View style={Ecommerce.container}>
+        <View style={Ecommerce.seachBar}>
+          <TextInput style={Ecommerce.input} placeholder='搜索商品'></TextInput>
+          <Button style={Ecommerce.button} title='搜索'></Button>
+        </View>
+
+        <View style={Ecommerce.advertisement}>
+          <ScrollView ref="scrollView"
+          horizontal={true}
+          showsHorizontalScrollIndicator={false}
+          pagingEnable={true}
+          >
+            <Text style={{
+              width:100,
+              height:180,
+              backgroundColor:'gray'
+            }}>广告1</Text>
+
+            <Text style={
+              {
+                width:100,
+                height:180,
+                backgroundColor:'orange'
+              }
+            }>广告2</Text>
+            <Text style={{
+              width:100,
+              height:180,
+              backgroundColor:'yellow'
+            }}>广告3</Text>
+          </ScrollView>
+          
+        </View>
+
+        <View style={Ecommerce.products}></View>
+      </View>
+    );
+  }
+}
+
+Ecommerce = StyleSheet.create({
+  container:{
+    flex:1,
+    backgroundColor:'#e0e0e0',
+  },
+  seachBar:{
+    marginTop:  Platform.OS == 'ios' ? 30 : 0,
+    backgroundColor:'red',
+    alignItems:'center',
+    justifyContent:'center',
+    height:40,
+    flexDirection:'row',
+  },
+  advertisement:{
+    // backgroundColor:'green',
+    height:180,
+    // justifyContent:'center',
+    // alignItems:'center',
+  },
+  products:{
+    flex:1,
+    backgroundColor:'blue',
+    justifyContent:'center',
+    alignItems:'center',
+  },
+  input:{
+    borderColor:'gray',
+    borderWidth:2,
+    flex:1,
+  },
+  button:{
+    flex:1,
+  },
+});
+```
