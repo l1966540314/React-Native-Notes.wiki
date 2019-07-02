@@ -98,6 +98,7 @@ Ecommerce = StyleSheet.create({
 });
 ```
 ### 设计轮播模块
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/SimulatorScreenShot%20-%20iPhone%20X%20-%202019-07-02%20at%2017.45.45.png?raw=true)
 ```js
 type Props = {};
 export default class App extends Component<Props> {
