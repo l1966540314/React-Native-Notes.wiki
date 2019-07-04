@@ -263,3 +263,5 @@ export default class App extends Component<Props> {
   }
 }
 ```
+### 组件生命周期
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202019-07-04%20%E4%B8%8B%E5%8D%884.32.35.png?raw=true)
