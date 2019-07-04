@@ -179,3 +179,87 @@ Ecommerce = StyleSheet.create({
   },
 });
 ```
+### 轮播动起来
+![](https://github.com/l1966540314/React-Native-Notes/blob/master/Img/Simulator%20Screen%20Shot%20-%20iPhone%20X%20-%202019-07-04%20at%2016.25.29.png?raw=true)
+
+```js
+const instructions = Platform.select({
+  ios: 'Press Cmd+R to reload,\n' + 'Cmd+D or shake for dev menu',
+  android:
+    'Double tap R on your keyboard to reload,\n' +
+    'Shake or press menu button for dev menu',
+});
+
+type Props = {};
+export default class App extends Component<Props> {
+  constructor(props){
+    super(props);
+    this.state = {
+      currentPage: 0
+    };
+  }
+  render() {
+    return (
+      <View style={Ecommerce.container}>
+        <View style={Ecommerce.seachBar}>
+          <TextInput style={Ecommerce.input} placeholder='搜索商品'></TextInput>
+          <Button style={Ecommerce.button} title='搜索'></Button>
+        </View>
+
+        <View style={Ecommerce.advertisement}>
+          <ScrollView ref="scrollView"
+          horizontal={true}
+          showsHorizontalScrollIndicator={false}
+          pagingEnable={true}
+          >
+            <Text style={{
+              width:Dimensions.get('window').width,
+              height:180,
+              backgroundColor:'gray'
+            }}>广告1</Text>
+
+            <Text style={
+              {
+                width:Dimensions.get('window').width,
+                height:180,
+                backgroundColor:'orange'
+              }
+            }>广告2</Text>
+
+            <Text style={{
+              width:Dimensions.get('window').width,
+              height:180,
+              backgroundColor:'yellow'
+            }}>广告3</Text>
+          </ScrollView>
+          
+        </View>
+
+        <View style={Ecommerce.products}></View>
+      </View>
+    );
+  }
+
+  componentDidMount(){
+    this._startTimer();
+  }
+
+  componentWillUnmount(){
+    clearInterval(this.interval);
+  };
+
+  _startTimer(){
+    this.interval = setInterval(() => {
+      
+      nextPage = this.state.currentPage + 1;
+      if(nextPage >= 3){
+        nextPage = 0;
+      }
+
+      this.setState({currentPage: nextPage});
+      const offSetX = nextPage*Dimensions.get('window').width;
+      this.refs.scrollView.scrollResponderScrollTo({x:offSetX, y: 0, animated:true});
+    }, 2000);
+  }
+}
+```
